@@ -139,18 +139,29 @@
 
                 <!-- Project 3 -->
                 <div class="project-card fade-up" style="transition-delay: 0.2s;">
-                    <div class="project-tag">Open Source</div>
+                    <div class="project-tag">Open Source · PyPI</div>
                     <h3>Pytestgen-ai</h3>
-                    <p class="project-subtitle">PyPI Package</p>
-                    <p>Engineered a Python CLI tool that statically analyzes source code using the ast module — extracting function signatures and class hierarchies — and feeds context into Groq AI via structured prompts to generate accurate pytest unit tests. Detects external calls and auto-mocks dependencies. Published on PyPI.</p>
+                    <p class="project-subtitle">CLI, REST API &amp; Live Web Playground (v0.2)</p>
+                    <ul style="padding-left: 1.2rem; margin-top: 1rem; margin-bottom: 1rem; color: #4a5d53;">
+                        <li style="margin-bottom: 0.5rem;">Built a closed-loop AI test generator (CLI, FastAPI, and Web Playground) that statically analyzes production Python (<code>async</code>, Pydantic, FastAPI/Flask, DI classes) via AST, verifies suites with <code>pytest --cov-branch</code>, and self-heals test bugs with rollback while flagging potential source bugs.</li>
+                        <li style="margin-bottom: 0.5rem;">Engineered multi-provider LLM orchestration (Groq, Claude, Gemini, OpenAI, local Ollama) over <code>httpx</code> featuring token-budget batching, prompt caching (50–90% cached-token savings), and incremental git <code>--diff</code> / <code>--append</code> workflows.</li>
+                        <li style="margin-bottom: 0.5rem;">Deployed a hardened 2-service architecture on Google Cloud Run with real-time SSE streaming, per-IP rate limiting + BYOK support, and a zero-secret gVisor sandbox runner protected by AST pre-checks, <code>resource.setrlimit</code> caps, and IAM/OIDC auth.</li>
+                    </ul>
                     <div class="tech-stack mb-3">
                         <span>Python</span>
                         <span>AST</span>
-                        <span>Groq AI</span>
                         <span>Pytest</span>
-                        <span>Asyncio</span>
+                        <span>FastAPI</span>
+                        <span>Multi-LLM</span>
+                        <span>SSE</span>
+                        <span>Docker</span>
+                        <span>Cloud Run</span>
                     </div>
-                    <a href="https://pypi.org/project/pytestgen-ai/" target="_blank" class="btn primary-btn" style="padding: 0.5rem 1rem; font-size: 0.9rem; display: inline-block; margin-top: 1.5rem;">View on PyPI</a>
+                    <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem;">
+                        <a href="https://pytestgen-ai-831098764239.us-west1.run.app" target="_blank" class="btn primary-btn" style="padding: 0.5rem 1rem; font-size: 0.9rem; display: inline-block;">Live Playground ↗</a>
+                        <a href="https://pypi.org/project/pytestgen-ai/" target="_blank" class="btn secondary-btn" style="padding: 0.5rem 1rem; font-size: 0.9rem; display: inline-block;">PyPI ↗</a>
+                        <a href="https://github.com/srikaaviya/pytestgen-ai" target="_blank" class="btn secondary-btn" style="padding: 0.5rem 1rem; font-size: 0.9rem; display: inline-block;">GitHub ↗</a>
+                    </div>
                 </div>
 
                 <!-- Project 4 -->
